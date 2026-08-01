@@ -59,7 +59,7 @@ Add to your `Cargo.toml`:
 ```toml
 [dependencies]
 candle-index-select-cu = "0.0.1"
-candle-core = { version = "0.9", features = ["cuda"] }
+candle-core = { version = "0.11", features = ["cuda"] }
 ```
 
 Then use it in your code:
@@ -84,7 +84,7 @@ For better compatibility to CPU and other backends, consider wrapping the usage 
 ```toml
 [dependencies]
 candle-index-select-cu = { version = "0.0.1", optional = true }
-candle-core = "0.9"
+candle-core = "0.11"
 
 [features]
 default = []
@@ -114,7 +114,7 @@ This crate supports both older and newer versions of candle/cudarc:
 
 | Feature | Candle Version | cudarc Version | Default |
 |---------|---------------|----------------|---------|
-| `cuda-12` | 0.9+ | 0.16+ | ✅ |
+| `cuda-12` | 0.11 | 0.19+ | ✅ |
 | `cuda-11` | pre-0.9 (0.6, 0.7, 0.8) | pre-0.16 | |
 
 ### For candle 0.9+ (default)

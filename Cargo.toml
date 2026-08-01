@@ -3,7 +3,7 @@ name = "candle-index-select-cu"
 version = "0.0.1"
 edition = "2021"
 license = "MIT OR Apache-2.0"
-description = "Shim for candle 0.10.x compatibility (falls back to Tensor::index_select)."
+description = "Shim for candle 0.11.x compatibility (falls back to Tensor::index_select)."
 repository = "https://github.com/michaelfeil/candle-index-select-cu"
 authors = ["Michael Feil"]
 
@@ -17,5 +17,5 @@ cuda-12 = []
 cuda-11 = []
 
 [dependencies]
-candle = { version = "=0.10.1", package = "candle-core" }
+candle = { version = "0.11", package = "candle-core" }
 half = { version = "2.3.1", features = ["num-traits"] }
